@@ -1,0 +1,27 @@
+body {
+  background-color: #f8f4ef;
+}
+
+.encabezado {
+  background-color: #6f4e37;
+}
+
+.producto {
+  transition: transform 0.2s;
+}
+
+.producto:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Al imprimir, solo se ve el comprobante */
+@media print {
+  .no-imprimir {
+    display: none !important;
+  }
+
+  body {
+    background-color: white;
+  }
+}
